@@ -56,7 +56,7 @@ Under **Add** on the right:
 | **Clock**, **Date** | The time and date, in several styles |
 | **CPU** | Processor load |
 | **Memory** | Memory in use |
-| **Graphics** | Temperature or load of the graphics card |
+| **Graphics** | Temperature or load of the graphics card. The load is that of the 3D engine, as in Task Manager. |
 
 **Ready-made** adds a finished arrangement: **Big clock**, **Clock and date** or **Stats**.
 

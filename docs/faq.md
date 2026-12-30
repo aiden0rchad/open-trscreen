@@ -14,7 +14,7 @@ Yes. They're listed under **From TRCC**, and `.zt` files can be dropped on the w
 
 ## Will it cost me frames in games?
 
-It's built not to. The animation holds still while a game fills the screen, and the player stays on the efficiency cores if your processor has them. In tests with a Cyberpunk 2077 benchmark, there was no frame rate difference with the player on or off.
+It's built not to. The animation holds still while a game fills the screen, and the player stays on the efficiency cores if your processor has them. In Cyberpunk 2077's benchmark, the frame rate was the same with the player on and off. [The numbers](/player#in-a-game).
 
 ## Is it safe with anti-cheat?
 
