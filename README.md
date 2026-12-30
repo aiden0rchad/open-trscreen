@@ -20,14 +20,15 @@ Open TRscreen replaces TRCC, the program that comes with Thermalright's screen c
 
 ## Why I made this
 
-Thermalright's official app, TRCC, used way too much CPU and memory just to show a small animation. So I made a lighter one.
+I wasn't happy with TRCC, Thermalright's official app:
 
-| On my PC, showing an animation | CPU (share of one core) | Memory |
-|---|---|---|
-| TRCC and its helper programs | about 17 % | about 340 MB |
-| Open TRscreen | about 0.4 % | 24–30 MB |
+- **Slow and unreliable.** It took a long time to load and barely worked at times.
+- **Bad with GIFs and videos.** I couldn't get it to convert them properly.
+- **CPU:** about 17 % of one core, just to show a small animation.
+- **Memory:** about 340 MB.
+- **FPS:** about 3 FPS off my 1 % lows in Cyberpunk 2077, when the processor was the limit.
 
-It cost me a few frames too. In Cyberpunk 2077, with the processor as the limit, TRCC took about **3 FPS off the 1 % lows** (75 instead of 78) and less than 1 FPS off the average. That's three runs each at a low resolution. At 4K, where the graphics card is the limit, I saw no difference.
+So I made a lighter one. Open TRscreen uses about **0.4 % of one core** and **24–30 MB**, and even less while you play.
 
 ## Will it work with my cooler?
 
@@ -56,7 +57,7 @@ All animated, all with live readings or a clock already in place. Click one, pre
 - **Adds** a clock, the date, your own words, and the load of your processor, memory and graphics card, or the card's temperature.
 - **Edits** crop, zoom, rotation, colours, speed, and where the loop starts and ends.
 - **Keeps** as many looks as you like, saved as you go.
-- **Stays out of your games.** The animation holds still, and the player drops to 6 MB of memory and 0.04 % of one processor core. You can turn that off for each look.
+- **Stays out of your games.** The animation holds still while you play. You can turn that off for each look.
 - **Lets TRCC back in.** Open TRCC and the player lets go of the screen. One command [removes Open TRscreen](https://aiden0rchad.github.io/open-trscreen/getting-started#remove-or-go-back-to-trcc) and turns TRCC on again.
 
 ## Good to know
@@ -68,7 +69,7 @@ All animated, all with live readings or a clock already in place. Click one, pre
 
 ## Bugs and contributions
 
-If something doesn't work, look at [troubleshooting](https://aiden0rchad.github.io/open-trscreen/troubleshooting) or [open an issue](https://github.com/aiden0rchad/open-trscreen/issues/new/choose). PRs are welcome: [CONTRIBUTING.md](.github/CONTRIBUTING.md) has the checks to run, and the [development guide](https://aiden0rchad.github.io/open-trscreen/development) explains how to build it. Please report security problems privately, as described in [SECURITY.md](.github/SECURITY.md).
+If something doesn't work, look at [troubleshooting](https://aiden0rchad.github.io/open-trscreen/troubleshooting) or [open an issue](https://github.com/aiden0rchad/open-trscreen/issues/new/choose). PRs are welcome: start with [CONTRIBUTING.md](.github/CONTRIBUTING.md). Please report [security problems](.github/SECURITY.md) privately.
 
 If you like it, you can [buy me a coffee](https://www.buymeacoffee.com/aiden0rchad).
 
