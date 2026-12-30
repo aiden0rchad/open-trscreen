@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2A33"/><stop offset="1" stop-color="#0D0C12"/></linearGradient>
+<linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="84" y1="84" x2="428" y2="428"><stop offset="0" stop-color="#FFE39A"/><stop offset=".5" stop-color="#E3AC3C"/><stop offset="1" stop-color="#B07A1E"/></linearGradient>
+<linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27D9E8"/><stop offset=".5" stop-color="#5A6BFF"/><stop offset="1" stop-color="#C63CEB"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="26"/></filter>
+<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity=".07"/></linearGradient>
+</defs>
+<rect x="16" y="16" width="480" height="480" rx="112" fill="url(#base)"/>
+<rect x="18.0" y="18.0" width="476" height="476" rx="110.0" fill="none" stroke="url(#rim)" stroke-width="4"/>
+<rect x="84" y="94" width="344" height="193" rx="36" fill="url(#aurora)" filter="url(#glow)" opacity=".55"/><rect x="84" y="84" width="344" height="193" rx="36" fill="url(#aurora)"/><rect x="86" y="86" width="340" height="189" rx="34" fill="none" stroke="url(#edge)" stroke-width="4"/><rect x="84" y="301" width="160.0" height="127" rx="36" fill="url(#gold)"/><rect x="86" y="303" width="156.0" height="123" rx="34" fill="none" stroke="url(#edge)" stroke-width="4"/><rect x="268.0" y="301" width="160.0" height="127" rx="36" fill="url(#gold)"/><rect x="270.0" y="303" width="156.0" height="123" rx="34" fill="none" stroke="url(#edge)" stroke-width="4"/><path d="M308.0 180.5 L242.0 218.6 L242.0 142.4Z" fill="#fff" stroke="#fff" stroke-width="22.0" stroke-linejoin="round"/>
+</svg>

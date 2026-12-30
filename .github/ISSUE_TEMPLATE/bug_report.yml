@@ -1,0 +1,30 @@
+name: Bug report
+description: Something doesn't work
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: Please try [troubleshooting](https://aiden0rchad.github.io/open-trscreen/troubleshooting) first. Check screenshots and logs for private details before you attach them.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Version, cooler and Windows
+      placeholder: |
+        Open TRscreen 1.0.0
+        Cooler: Thermalright Frozen Warframe
+        Windows 11 25H2
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Messages
+      description: The exact text of any error, and the end of C:\Program Files\TRscreen\trscreen.log.
+      render: text

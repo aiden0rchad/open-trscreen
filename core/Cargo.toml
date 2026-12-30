@@ -1,0 +1,21 @@
+[package]
+name = "trscreen-core"
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[[example]]
+name = "bake"
+required-features = ["edit"]
+
+[features]
+# everything the editor needs; the player builds without it and has no dependencies here
+edit = ["dep:image", "dep:ab_glyph", "dep:fontdb", "dep:serde", "dep:serde_json"]
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["gif", "png", "jpeg", "webp", "bmp"], optional = true }
+ab_glyph = { version = "0.2", optional = true }
+fontdb = { version = "0.24", optional = true }
+serde = { version = "1", features = ["derive"], optional = true }
+serde_json = { version = "1", features = ["float_roundtrip"], optional = true }

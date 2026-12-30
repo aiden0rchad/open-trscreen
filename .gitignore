@@ -1,0 +1,11 @@
+.DS_Store
+*.new
+/dist/
+/target
+/target-win
+/vendor
+/.cargo-home
+/docs/node_modules/
+/docs/.vitepress/cache/
+/docs/.vitepress/dist/
+__pycache__/

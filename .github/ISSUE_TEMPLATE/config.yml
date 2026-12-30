@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting
+    url: https://aiden0rchad.github.io/open-trscreen/troubleshooting
+    about: Fixes for the most common problems.
+  - name: Private security report
+    url: https://github.com/aiden0rchad/open-trscreen/security/advisories/new
+    about: Report suspected vulnerabilities privately.

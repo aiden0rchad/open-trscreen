@@ -1,0 +1,21 @@
+name: Cooler report
+description: Tell others what works, or doesn't, with your cooler
+title: "[Cooler]: "
+body:
+  - type: input
+    id: cooler
+    attributes:
+      label: Your cooler
+    validations:
+      required: true
+  - type: input
+    id: usb
+    attributes:
+      label: Name in Device Manager, under Disk drives
+      placeholder: USBLCD USB PRC System USB Device
+  - type: textarea
+    id: result
+    attributes:
+      label: What works, and what doesn't?
+    validations:
+      required: true
