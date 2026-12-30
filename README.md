@@ -27,6 +27,8 @@ Thermalright's official app, TRCC, used way too much CPU and memory just to show
 | TRCC and its helper programs | about 17 % | about 340 MB |
 | Open TRscreen | about 0.4 % | 24–30 MB |
 
+It cost me a few frames too. In Cyberpunk 2077, with the processor as the limit, TRCC took about **3 FPS off the 1 % lows** (75 instead of 78) and less than 1 FPS off the average. That's three runs each at a low resolution. At 4K, where the graphics card is the limit, I saw no difference.
+
 ## Will it work with my cooler?
 
 It's made for the **Thermalright Frozen Warframe** with the **320×240 screen** (USB ID `0402:3922`), on 64-bit Windows. Other Thermalright screens aren't supported. [How to check yours](https://aiden0rchad.github.io/open-trscreen/getting-started#will-it-work-with-my-cooler).
