@@ -14,9 +14,18 @@
 
 </div>
 
-TRCC, the program that comes with Thermalright's screen coolers, is hard to customize and keeps working in the background. Open TRscreen does the same job with less. Drop in a file, drag a clock where you want it, and press **Show on cooler**. Then close the window: only a 0.3 MB player keeps running, and it pauses the animation while you play.
+Open TRscreen replaces TRCC, the program that comes with Thermalright's screen coolers. Drop in a file, drag a clock where you want it, and press **Show on cooler**. Then close the window: only a 0.3 MB player keeps running, and it pauses the animation while you play.
 
 ![Open TRscreen with the Reactor sample open](docs/public/editor.png)
+
+## Why I made this
+
+Thermalright's official app, TRCC, used way too much CPU and memory just to show a small animation. So I made a lighter one.
+
+| On my PC, showing an animation | CPU (share of one core) | Memory |
+|---|---|---|
+| TRCC and its helper programs | about 17 % | about 340 MB |
+| Open TRscreen | about 0.4 % | 24–30 MB |
 
 ## Will it work with my cooler?
 
