@@ -21,6 +21,8 @@ rustup target add x86_64-pc-windows-gnu
 windows/test-install.sh     # the installer with stand-ins for Windows; needs PowerShell (pwsh)
 ```
 
+Use a current mingw-w64, such as the one in Homebrew or Ubuntu 26.04. With the older one in Ubuntu 24.04 everything builds, but the programs crash when they start.
+
 The programs end up in `target-win/x86_64-pc-windows-gnu/release/`.
 
 To try the editor on macOS or Linux, without a cooler: `cargo run --release -p trscreen`.
