@@ -29,8 +29,9 @@ Start-Sleep 3
 Check 'the player still runs without a cooler' (Get-Process trscreen-player -ea 0)
 
 # Without a cooler, an update must notice that and put everything back.
-$failed = ''; try { & "$from\install.ps1" *> "$env:TEMP\update.txt" } catch { $failed = "$_" }
-Check "an update without a cooler goes back ($failed)" ($failed -match 'did not reach' -and (Get-ScheduledTask TRscreen).State -eq 'Running' -and -not (Test-Path "$dir\before"))
+cmd /c "powershell -NoProfile -ExecutionPolicy Bypass -File `"$from\install.ps1`" > `"$env:TEMP\update.txt`" 2>&1"
+$failed = $LASTEXITCODE; $said = Get-Content "$env:TEMP\update.txt" -Raw; $said
+Check 'an update without a cooler goes back' ($failed -ne 0 -and ($said -replace '\s') -match 'didnotreach' -and (Get-ScheduledTask TRscreen).State -eq 'Running' -and -not (Test-Path "$dir\before"))
 
 powershell -NoProfile -ExecutionPolicy Bypass -File "$dir\install.ps1" -Undo
 Check 'it is removed' (-not (Test-Path $dir) -and -not (Test-Path $link) -and -not (Get-ScheduledTask TRscreen -ea 0) -and -not (Get-Process trscreen-player -ea 0))
